@@ -6,7 +6,7 @@ export const testimonials: Testimonial[] = [
     name: "Priya N.",
     rating: 5,
     text: "Five stars for the Portable LED Projector. Great build quality, and features like the keystone correction work exactly as promised.",
-    location: "Las Vegas, NV",
+    location: "Austin, TX",
     product: "Portable LED Projector",
   },
   {
