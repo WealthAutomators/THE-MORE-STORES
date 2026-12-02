@@ -31,7 +31,7 @@ export default function AboutPage() {
               beauty, family, pets, and beyond — a modern department store energy in one marketplace.
             </p>
             <p className="mt-4">
-              Based in Las Vegas, Nevada, we curate products that feel polished, practical, and worth
+              We curate products that feel polished, practical, and worth
               bringing home. Every item is selected for quality and everyday value, with a shopping
               experience designed to feel bold, clear, and easy from browse to checkout.
             </p>
